@@ -60,6 +60,8 @@ Now, you also have several sound effect (SFX) options as well:
 These sound effects are already explained under "Current Features" above but should also be rather self-explanatory.  
 Don't forget to save when you're done!  
 
+**Warning:** As of version 2.4.0 of SWADE, there are many available settings for "Reload Procedure" on the weapons. These are not fully supported by SWIM yet. The only options you want to select there are "none" for weapons without a magazine (bows, consumable weapons, etc.) and "full" for everything else. Do not use any other setting as it would conflict with SWIM.  
+
 ### Ammo Configuration Options  
 
 Ammunition has config options as well. These are shown on each item as every item can be used as ammo (except consumables, don't use these as ammo for now). You can access the options in the same way as on weapons:  
