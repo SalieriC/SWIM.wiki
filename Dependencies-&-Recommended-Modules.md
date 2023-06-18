@@ -9,10 +9,6 @@ These are the modules you'll have to install and activate in order to use SWIM.
 
 [SUCC (SWADE Ultimate Condition Changer)](https://github.com/SalieriC/SUCC) is a module created by Javier Rivera Castro and myself and is a new dependency for SWIM. It is now completely replacing Combat Utility Belt (CUB) because since SWADE v.1+ the way how conditions are handled by the system changed dramatically. CUB will likely take a long time to be fully compatible with the SWADE system, if it ever will be again. This is why I decided to make a module to do what I need myself (after Javier convinced me). SUCC provides a native support for SWADE and thus is very light on the user configuration. No more complicated CUB setup required. It is required to use SWIM and because makes extended use of it. Because of that it is mandatory to keep SUCC up to date whenever you update SWIM.
 
-## Compendium Folders
-
-The compendiums in SWIM contain folders set up by [Compendium Folders](https://github.com/earlSt1/vtt-compendium-folders/). Chances are you already have that as it is required by all the official PEG Inc. modules anyway.
-
 ## Lib Wrapper
 
 [Lib Wrapper](https://github.com/ruipin/fvtt-lib-wrapper) is a library. You're unlikely to notice it at all but offers me some more abilities.
