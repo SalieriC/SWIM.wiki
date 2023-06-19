@@ -59,8 +59,9 @@ Now, you also have several sound effect (SFX) options as well:
 ![Weapon SFX Config](https://github.com/SalieriC/SWADE-Immersive-Macros/blob/main/img/macros/ammo_mgm/weapon_config_sfx.png?raw=true)  
 These sound effects are already explained under "Current Features" above but should also be rather self-explanatory.  
 Don't forget to save when you're done!  
+- **Reload Procedure** is a setting from SWADE which you can find on the weapon item itself. This is somewhat important as SWIM uses it as well. "None" will mean that the weapon does not require a reload action such as bows. "Full" means the weapon reloads fully by default, while "Single" will only reload a single bullet by default (you can change this default value every time on the dialogue so that you can still use your speed loader or reload the weapon fully outside of combat without executing the macro several times).
 
-**Warning:** As of version 2.4.0 of SWADE, there are many available settings for "Reload Procedure" on the weapons. These are not fully supported by SWIM yet. The only options you want to select there are "none" for weapons without a magazine (bows, consumable weapons, etc.) and "full" for everything else. Do not use any other setting as it would conflict with SWIM.  
+**Warning:** There are other reload procedures offered by SWADE. Do not use any other settings than the ones mentioned above as it would conflict with SWIM.  
 
 ### Ammo Configuration Options  
 
