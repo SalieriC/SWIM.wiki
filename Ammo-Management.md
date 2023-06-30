@@ -2,6 +2,7 @@
 
 This macro is actually several scripts with one goal: To completely overhaul the ammo usage of the core system by introducing new features, a way to handle grenades and other consumable weapons, sound effects and more. It even supports ammo for melee weapons and active effects that come from Ammo.  
 Please read this wiki page carefully to get an idea of the features and how they work.  
+If you want only the SFX but never worry about the ammunition, you can do so using the BRSW support (see below).  
 
 ## Current Features
 
@@ -39,6 +40,7 @@ Please read this wiki page carefully to get an idea of the features and how they
   - For bursts (expended shots less than 5) the macro will play the shooting SFX multiple times.  
 - Each sfx can be set up individually for each weapon.  
 - Optional integration for [Better Rolls (BRSW)](https://foundryvtt.com/packages/betterrolls-swade2).
+- - Can only play the SFX but never reduce ammunition with the BRSW support (see below).  
 - Game setting, allowing GMs to rule that NPCs do not use Ammo items from inventory. NPCs will still use Ammo in the weapon (magazines, clips, etc.) but won't require an item to draw ammo from. Instead they will just reload the weapon to the maximum shots (or by 1 shot if "Single Reload" is checked) without using an item from the inventory. This is especially useful for official modules which do not populate actors with ammunition, making prep for SWIM compatibility a little easier.  
 
 ## SWIM Config
@@ -94,11 +96,13 @@ This is now the default behaviour. To activate the former behaviour (NPCs need a
 If you're using Better Rolls for SWADE (BRSW), there is a way to fully automate the Shooting part of the macro. Each skill roll from the weapon will then execute the macro, play the sfx (if set up) and use the ammo properly. Setting this up is rather easy:  
 
 1. Import the macro `SWIM: Ammo usage` from the compendium into your world.  
-2. Make sure "Subtract ammy by default" in the BR2 settings is **disabled**.
+2. Make sure "Subtract ammo by default" in the BR2 settings is **disabled**.
 3. Make sure the "Ammunition Management" option in the SWADE settings is **disabled**.
-4. Reload wour world (F5).
+4. Make sure the "BRSW Support" option in the SWIM settings ("SFX & VFX Options" tab) is **enabled**.
+5. Set the "BRSW Support Ammo Management" option to either "Full" or "SFX only" depending on your preference.
+6. Reload your world (F5).
 
-That is all there is to it. Now, whenever a *Shooting*, *Athletics* or *Untrained* roll is initiated from a weapon card, the macro will execute and - if it detects circumstances which require it to do its thing - uses the ammo. You are not supposed to chech the "Subtract ammo" option in the BRSW chat card however, the "SWIM: Ammo usage" should be marked by default and should stay that way. Keep in mind that the `SWIM: Ammo usage` macro is not made for humans but solely for BRSW. Do not execute it manually, use the other Ammo Management macro instead (the one with the grey icon).  
+That is all there is to it. Now, whenever a *Shooting*, *Athletics* or *Untrained* roll is initiated from a weapon card, the macro will execute and - if it detects circumstances which require it to do its thing - uses the ammo. You are not supposed to check the "Subtract ammo" option in the BRSW chat card however, the "SWIM: Ammo usage" should be marked by default and should stay that way. Keep in mind that the `SWIM: Ammo usage` macro is not made for humans but solely for BRSW. Do not execute it manually, use the other Ammo Management macro instead (the one with the grey icon).  
 
 ### Disabling the BRSW integrated ammo management button  
 
