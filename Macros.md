@@ -86,7 +86,7 @@ This macro basically just opens a dialogue that asks for a fear modifier and the
 **Requirements:** None.
 **Immersion setting:** SFX.  
 **Description:**  
-This is a rather simple macro that marks a token as Incapacitated! and is mainly intended for NPC Extras. It requires CUB to toggle the Inc.! status and Health Estimate.  
+This is a rather simple macro that marks a token as Incapacitated! and is mainly intended for NPC Extras.
 The macro plays a sound effect on execution and will mark all selected as Inc.! It works both ways though and can uncheck Inc.! if needed.  
 
 ### Power Point Management (CURRENTLY NOT WORKING)  
@@ -170,6 +170,16 @@ Additionally, the user can set up a light colour for the light source and it wil
 **The illumination level** can be set to a default by the GM in the scenes lighting section on the left. There is a button that lets you configure the default for players for that scene.
 
 **WARNING:** This macro will **irreversibly overwrite your configured detection modes on the token!** This is because it's really hard to deal with them atm. It will set up "Basic sight" and "See heat" as the others are not that useful for SWADE right now. I will adjust that when this changes.
+
+### Travel Calculator  
+
+**Requirements:** None.  
+**Immersion setting:**  
+
+- Images  
+
+**Description:**  
+This takes inputs from you in the form of a number in Kilometres (or miles if you're hell-bound on using terrible units) as well as your means of travel. Then it'll calculate for you how long it'll take to complete the journey, display the result and shows a flavourful image to all the players. A really simple function but it might go a long way if you travel a lot.  
 
 ### Chase Setup  
 
