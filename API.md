@@ -101,6 +101,22 @@ This will run the migration of SWIM that changes items and actors to the new set
 - `actor` {object}: A swade actor, if you only have a token pass `token.actor`, the migration will then update the tokens actor *and* the actor it originated from as well as all their items. If you don't wish to migrate an actor pass it as a boolean and make it `false`.  
 - `item` {object}: A swade item, the migration will then update the item *only* the actor remains unchanged. If you don't wish to migrate an item pass it as a boolean and make it `false`.  
 
+### Draw Cards
+  
+SWIM comes with its own deck of cards. It is easier to use than the Foundry card API but offers only very limited functionality. It is mainly useful for developers who just need a very quick card draw. It properly emulates a deck of cards, always draws from top and can run out of cards. It utilises a standard 54 card deck with two Jokers.  
+`swim.draw_cards(numberOfCards, playSound)`  
+  
+- `numberOfCards` (Number): The number of cards you want to draw.  
+- `playSound` (Boolean): Whether or not you want to play a sound effect, defaults to true but will always only play the SFX for the user calling the function.  
+  
+### Shuffle Deck
+  
+Since the deck can run out of cards and will remember the decks state until you reload the world, it will be necessary to shuffle the deck from time to time. Usually you should do that each time you want to draw cards as there is currently no way to know the remaining number of cards in the deck. It uses a Fisher-Yates shuffle to ensure that each permutation has an equal probability.  
+`swim.shuffle_deck(playSound, showNotification)`  
+  
+- `playSound` (Boolean): Whether or not you want to play a sound effect, defaults to true but will always only play the SFX for the user calling the function.
+- `showNotification` (Boolean): Whether or not you want to show the notification that the deck was shuffled.  
+
 ## Feature Functions
 
 The following functions present the core features of SWIM. They are probably less useful for macro and module devs but presented here anyway in case you want to utilise them.  
