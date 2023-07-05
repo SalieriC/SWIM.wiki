@@ -64,9 +64,21 @@ This is basically a planned delay in script execution. Use it responsibly, too l
 
 ### Get official class
 
-This returns the proper html div tag for the installed an active rules compendium module.  
+This returns the proper html div tag for the installed ans active rules compendium module.  
 `async swim.get_official_class()`  
-It currently supports the Savage Worlds Pathfinder, Deadlands, Sprawlrunners and SWADE Core modules in this priority order. This means that the divider will be used whichever is first in the aforementioned list if multiple are activated. So if you were to use Deadlands and SWADE Core in your world, the function would return the Deadlands class.  
+It supports all modules present in the [Official Modules File](https://github.com/SalieriC/SWADE-Immersive-Macros/blob/main/swim/scripts/official_modules.js). The code will search the file in reverse (bottom up) and stops at the first active module it finds. The file is set up to have core rule modules (SWADE and SWPF, those which come with the core rules) at the very top, followed by other modules in any order, all in English. After that any language may follow but also set up so that core rule modules come first. This ensures that the div is always that which belongs to your setting and language (although that may not be relevant in this case, it is for the next two functions).  
+
+### Get official Journal Link
+This will return the journal link of an official module that corresponds to the entered `searchString`.  
+`async get_official_journal_link(searchString)`  
+- `searchString` (string): Needs to be the exact string found in the [Official Modules File](https://github.com/SalieriC/SWADE-Immersive-Macros/blob/main/swim/scripts/official_modules.js), i.e. 'size'.
+Please see [Get Official Closs](https://github.com/SalieriC/SWADE-Immersive-Macros/wiki/API#get-official-class) to learn how it chooses the link, the way it operates is the same.  
+
+### Get official Compendium Key
+This will return the compendium key of an official module that corresponds to the entered `searchString`.  
+`async _get_official_compendium_key(searchString)`  
+- `searchString` (string): Needs to be the exact string found in the [Official Modules File](https://github.com/SalieriC/SWADE-Immersive-Macros/blob/main/swim/scripts/official_modules.js), i.e. 'hindrances' (mind the s).
+Please see [Get Official Closs](https://github.com/SalieriC/SWADE-Immersive-Macros/wiki/API#get-official-class) to learn how it chooses the link, the way it operates is the same.  
 
 ### Get Actor SFX
 
