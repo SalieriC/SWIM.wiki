@@ -214,6 +214,16 @@ A utility macro made by [Bruno Calado](https://github.com/brunocalado) that calc
 **Description:**  
 A utility macro made by [Bruno Calado](https://github.com/brunocalado) that calculates Scale depending on Size and gives the appropriate malus/bonus. Requires a target to function.  
 
+### Tester  
+
+**Immersion setting:** None.  
+**Description:**  
+The Tester macro is currently in a kind of beta state, as it isn't quite where I want it to be yet but it certainly is capable and useable yet (unless I missed something obvious. The macro has two parts: Test and Support.  
+**Test**  
+This part covers the test rules in SWADE, it asks for a skill or attribute to be used and whether Distracted or Vulnerable shall be applied on a success. Afterwards the GM will be asked to roll against the results total and effect will then be determined and applied. This is intended for players testing NPCs. Due to technical limitations it is currently not feasible to ask a player for a roll to resist, at least not with some pretty hacky stuff. I do plan to change that in the future though.  
+**Support**  
+This covers the rules for support. It asks for a roll and will apply effects to the target depending on the result. Effects are applied as an active effect. Due to technical limitations, it is not possible to remove an active effect after the next roll and thus users need to delete the effect manually after the next roll, so be aware of that. This is something I can try to change in the future, at least with BRSW in use but haven't found the time to do so yet.  
+
 ### Loot-o-Mat  
 
 **Immersion setting:** None.  
