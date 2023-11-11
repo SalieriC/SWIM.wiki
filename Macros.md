@@ -175,11 +175,32 @@ Additionally, the user can set up a light colour for the light source and it wil
 
 **Requirements:** None.  
 **Immersion setting:**  
-
+- SFX
 - Images  
 
 **Description:**  
 This takes inputs from you in the form of a number in Kilometres (or miles if you're hell-bound on using terrible units) as well as your means of travel. Then it'll calculate for you how long it'll take to complete the journey, display the result and shows a flavourful image to all the players. A really simple function but it might go a long way if you travel a lot.  
+The travel calculator can also be run in stealth mode which will not notify players that you just calculated a journey (prevent sfx playback and won't show the travel image.  
+You can also customise the travel calculator with your own means of travel by creating a JSON and provide it in the SWIM settings -> Macro Options. The JSON needs to follow a strict format, so it is more for experienced users. Below you can find an example on how to set it up:  
+```json
+[
+    {
+        "id": "uniqueid",
+        "name": "Any Name",
+        "speedPerHour": 3,
+        "image": "relative/file/path/to/image.webp",
+        "sfx": "relative/file/path/to/soundfile.ogg"
+    },
+    {
+        "id": "itsover9000",
+        "name": "ANY.loca.string.willWorkAsWell",
+        "speedPerHour": 9000,
+        "image": "relative/file/path/to/image.webp",
+        "sfx": "relative/file/path/to/soundfile.ogg"
+    }
+]
+```  
+While an image is strictly required (for now at least), a sound file (sfx) is optional. If you don't have a sound file, just set it to an empty string (`""`).  
 
 ### Chase Setup  
 
