@@ -1,5 +1,5 @@
 # SWADE Immersive Macros (SWIM)
-
+<p align="center"> <img src="https://raw.githubusercontent.com/SalieriC/SWADE-Immersive-Macros/main/img/swim-banner.webp" style="width: 900px; height: auto;"> </p>
 This is a selection of macros for Savage Worlds Players and GMs alike.  
 If you want to support me you can do so on my Ko-fi:  
 [![Ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/salieric)  
