@@ -345,3 +345,15 @@ It makes use of the very powerful API provided by [Warp Gate](https://github.com
 **Note:** The Power Effect Builder won't use the Invisible and Blind effects provided by Foundry. Those make tokens actually invisible/blind and that is really problematic for SWADE as it means that invisible actors can't be targeted and blind ones can't target others. But they can by the rules.  
 <p align="center"> <img src="https://github.com/SalieriC/SWADE-Immersive-Macros/blob/main/img/macros/power_effect_builder_showcase.gif?raw=true"> </p>  
 (Assets used in the scene are from JB2A, ForgottenAdventures, The Elder Scrolls and Adellos and not part of SWIM.)  
+
+### Dramatic Task Planner
+
+**Requirements:** None.  
+**Compatibility:**  
+
+- [Challenge Tracker](https://foundryvtt.com/packages/challenge-tracker) for a task token & round tracker (clock).
+
+**Immersion setting:** SFX.  
+**Description:**  
+This macro is intended for GMs only and makes setting up a Dramatic Task easy. Original code comes from brunocolado aka Mestre Digital aka md but was completely overhauled, refined and adjusted for SWIM.  
+By itself the macro allows you to quickly calculate the amount of tokens needed to succeed the task based on players amount and challenge rating. The macro can to much more though, allowing you to set up custom encounters, playing a dramtic SFX to get the attention of your players and it can even populate the amount of players if you target all participating players. It can also set up a dramatic task for each player which, by itself isn't that fancy unless you are also using Challenge Tracker which then allows you to automatically create a challenge tracker either for the sole or player-based dramatic task. The challenge tracker will also carry the name of the tokens targeted if you set up an individual task per token.  
