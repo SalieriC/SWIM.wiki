@@ -14,3 +14,4 @@ SWIM also has a function to automatically handle backlash if a critical failure 
 - Dynamic Backlash can be set in the SWIM settings but it will only roll on the table (make sure to import it into your world and set the name in the SWIM settings).
 - This can also be turned off independently of th BRSW support.
 - The regular backlash is fully automated and will also revert shape change forms, dismiss summoned creatures and terminate all powers if they are set with the Power Effect Builder.
+- It will also apply Fatigue (or Inc.) as per the base rules.
