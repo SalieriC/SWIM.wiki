@@ -336,11 +336,13 @@ When stopping (deleting) the combat, the game will automatically stop the combat
 
 - [Warp Gate](https://github.com/trioderegion/warpgate)  
 - [SUCC](https://github.com/SalieriC/SUCC)  
+- [ATL](https://github.com/kandashi/Active-Token-Lighting) (Soft requirement)
 
 **Immersion setting:** None atm.  
 **Description:**  
 An immensely powerful way of setting up Active Effects for the smite, darksight, arcane protection, burrow, damage field, protection, growth/shrink, deflection, sloth/speed, invisibility, confusion, beast friend and boost/lower powers (more to come) on multiple targets. It sets the AE up with the appropriate duration (also respecting the concentration edge if the caster (selected token) has it), end of turn message and so on.  
 It makes use of the very powerful API provided by [Warp Gate](https://github.com/trioderegion/warpgate) and [SUCC](https://github.com/SalieriC/SUCC) to apply the effect even on tokens the user doesn't have permission to edit. Make sure your SUCC and Warp Gate installations are up to date.  
+There is a soft requirement for the Effect Builder in [Active Token Effects by Kandashi](https://github.com/kandashi/Active-Token-Lighting) (Soft requirement). It is not strictly required but if you have it enabled, the effect for the *light* power will apply an actual light to the affected tokens.  
 **Please note:** To access some specific Features of the Power Effect Builder you need to make sure that all Powers have their original names at least together with their flavour names (i.e. "Deflecting Moonlight (Deflection)") otherwise the Power Effect Builder has no chance to find the power, which is important to set up maintenance modifiers and duration. **The duration for non-casters is always near infinite!** This is by design so that it only ends on the casters turn. If the power is not found on the caster the effect will get a proper duration however.  
 **Note:** The Power Effect Builder won't use the Invisible and Blind effects provided by Foundry. Those make tokens actually invisible/blind and that is really problematic for SWADE as it means that invisible actors can't be targeted and blind ones can't target others. But they can by the rules.  
 <p align="center"> <img src="https://github.com/SalieriC/SWADE-Immersive-Macros/blob/main/img/macros/power_effect_builder_showcase.gif?raw=true"> </p>  
